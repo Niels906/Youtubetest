@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<!-- Device IDs: round AMOLED watches with Connect IQ >= 4.2.1.
+     If the compiler rejects an ID, open the SDK Manager, check the exact ID and fix/remove it. -->
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application id="ccb99045-ded6-47f4-8c22-93bd93fcccf8" type="watchface" name="@Strings.AppName"
+                    entry="MinimalistApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.2.1">
+        <iq:products>
+            <!-- 454 x 454 -->
+            <iq:product id="fenix847mm"/>
+            <iq:product id="epix2pro51mm"/>
+            <iq:product id="fr965"/>
+            <iq:product id="venu3"/>
+            <iq:product id="descentmk351mm"/>
+            <!-- 416 x 416 -->
+            <iq:product id="fenix843mm"/>
+            <iq:product id="fenixe"/>
+            <iq:product id="epix2pro47mm"/>
+            <iq:product id="fr265"/>
+            <iq:product id="venu2"/>
+            <iq:product id="venu2plus"/>
+            <iq:product id="descentmk343mm"/>
+            <!-- 390 x 390 -->
+            <iq:product id="epix2pro42mm"/>
+            <iq:product id="fr165"/>
+            <iq:product id="fr165m"/>
+            <iq:product id="venu3s"/>
+            <iq:product id="vivoactive5"/>
+            <iq:product id="marq2"/>
+            <!-- 360 x 360 -->
+            <iq:product id="fr265s"/>
+            <iq:product id="venu2s"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="SensorHistory"/>
+            <iq:uses-permission id="UserProfile"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

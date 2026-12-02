@@ -1,0 +1,58 @@
+<settings>
+    <setting propertyKey="@Properties.Theme" title="@Strings.ThemeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ThemeBlue</listEntry>
+            <listEntry value="1">@Strings.ThemeBlack</listEntry>
+            <listEntry value="2">@Strings.ThemeGreen</listEntry>
+            <listEntry value="3">@Strings.ThemeBurgundy</listEntry>
+            <listEntry value="4">@Strings.ThemeSand</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.TopDial" title="@Strings.TopDialTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.GHeart</listEntry>
+            <listEntry value="1">@Strings.GBattery</listEntry>
+            <listEntry value="2">@Strings.GBodyBattery</listEntry>
+            <listEntry value="3">@Strings.GSteps</listEntry>
+            <listEntry value="4">@Strings.GStress</listEntry>
+            <listEntry value="5">@Strings.GFloors</listEntry>
+            <listEntry value="6">@Strings.GActive</listEntry>
+            <listEntry value="7">@Strings.None</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.BottomDial" title="@Strings.BottomDialTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.GHeart</listEntry>
+            <listEntry value="1">@Strings.GBattery</listEntry>
+            <listEntry value="2">@Strings.GBodyBattery</listEntry>
+            <listEntry value="3">@Strings.GSteps</listEntry>
+            <listEntry value="4">@Strings.GStress</listEntry>
+            <listEntry value="5">@Strings.GFloors</listEntry>
+            <listEntry value="6">@Strings.GActive</listEntry>
+            <listEntry value="7">@Strings.None</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.Window" title="@Strings.WindowTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.WDay</listEntry>
+            <listEntry value="1">@Strings.WWeekday</listEntry>
+            <listEntry value="2">@Strings.None</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.TextSpot" title="@Strings.TextSpotTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.TVo2</listEntry>
+            <listEntry value="1">@Strings.GHeart</listEntry>
+            <listEntry value="2">@Strings.TRestHr</listEntry>
+            <listEntry value="3">@Strings.TSteps</listEntry>
+            <listEntry value="4">@Strings.TCalories</listEntry>
+            <listEntry value="5">@Strings.TAltitude</listEntry>
+            <listEntry value="6">@Strings.TSun</listEntry>
+            <listEntry value="7">@Strings.TTemp</listEntry>
+            <listEntry value="8">@Strings.TNotif</listEntry>
+            <listEntry value="9">@Strings.GBattery</listEntry>
+            <listEntry value="10">@Strings.GBodyBattery</listEntry>
+            <listEntry value="11">@Strings.None</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

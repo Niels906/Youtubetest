@@ -1,0 +1,4 @@
+<drawables>
+    <bitmap id="DialDark" filename="dial_dark.png" />
+    <bitmap id="DialSand" filename="dial_sand.png" />
+</drawables>

@@ -1,0 +1,37 @@
+<strings>
+    <string id="AppName">1930's minimalist</string>
+
+    <string id="ThemeTitle">Dial colour</string>
+    <string id="ThemeBlue">Midnight blue</string>
+    <string id="ThemeBlack">Black</string>
+    <string id="ThemeGreen">Forest green</string>
+    <string id="ThemeBurgundy">Burgundy</string>
+    <string id="ThemeSand">Sand</string>
+
+    <string id="TopDialTitle">Top subdial</string>
+    <string id="BottomDialTitle">Bottom subdial</string>
+    <string id="WindowTitle">Date window</string>
+    <string id="TextSpotTitle">Text at 9 o'clock</string>
+
+    <string id="GHeart">Heart rate</string>
+    <string id="GBattery">Battery</string>
+    <string id="GBodyBattery">Body Battery</string>
+    <string id="GSteps">Steps (% of goal)</string>
+    <string id="GStress">Stress</string>
+    <string id="GFloors">Floors (% of goal)</string>
+    <string id="GActive">Active minutes (% of weekly goal)</string>
+
+    <string id="WDay">Day of month</string>
+    <string id="WWeekday">Weekday</string>
+
+    <string id="TVo2">VO2 max</string>
+    <string id="TRestHr">Resting heart rate</string>
+    <string id="TSteps">Steps</string>
+    <string id="TCalories">Calories</string>
+    <string id="TAltitude">Altitude</string>
+    <string id="TSun">Next sunrise / sunset</string>
+    <string id="TTemp">Temperature</string>
+    <string id="TNotif">Notifications</string>
+
+    <string id="None">None</string>
+</strings>

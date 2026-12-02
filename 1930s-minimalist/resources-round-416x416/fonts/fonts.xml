@@ -1,0 +1,7 @@
+<fonts>
+    <font id="Numerals" filename="numerals.fnt" antialias="true" />
+    <font id="DateFont" filename="datefont.fnt" antialias="true" />
+    <font id="LabelFont" filename="labelfont.fnt" antialias="true" />
+    <font id="ValueFont" filename="valuefont.fnt" antialias="true" />
+    <font id="TinyFont" filename="tinyfont.fnt" antialias="true" />
+</fonts>

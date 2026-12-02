@@ -1,0 +1,7 @@
+<properties>
+    <property id="Theme" type="number">0</property>
+    <property id="TopDial" type="number">0</property>
+    <property id="BottomDial" type="number">1</property>
+    <property id="Window" type="number">0</property>
+    <property id="TextSpot" type="number">0</property>
+</properties>
