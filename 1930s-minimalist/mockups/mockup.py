@@ -110,12 +110,18 @@ def hand(d, deg, length, width, bulge, col, edge, outline_only=False):
 
     def pt(along, side):
         return (C + (ux * along + nx * side) * K, C + (uy * along + ny * side) * K)
-    if bulge:
-        poly = [pt(-14, width / 2), pt(length * 0.62, width / 2), pt(length * 0.80, bulge),
-                pt(length, 0), pt(length * 0.80, -bulge), pt(length * 0.62, -width / 2), pt(-14, -width / 2)]
-    else:
-        poly = [pt(-22, width / 2), pt(length - 6, width * 0.32), pt(length, 0),
-                pt(length - 6, -width * 0.32), pt(-22, -width / 2)]
+    # slender shaft with a rounded lancet swelling near the tip (as in the photo)
+    w0 = width / 2
+    lance_start = 0.62 if bulge else 0.70
+    left, right = [pt(-16, w0)], [pt(-16, -w0)]
+    for i in range(41):
+        sfrac = lance_start + (1 - lance_start) * i / 40
+        u = (sfrac - lance_start) / (1 - lance_start)
+        wmax = bulge if bulge else w0 * 1.9
+        w = w0 * (1 - u) + (wmax - w0 * (1 - u)) * (math.sin(math.pi * u) ** 0.9) if u < 1 else 0
+        left.append(pt(length * sfrac, w))
+        right.append(pt(length * sfrac, -w))
+    poly = left + right[::-1]
     if outline_only:
         d.polygon(poly, outline=col + (255,), width=int(1.6 * K))
     else:
@@ -158,8 +164,8 @@ def face(t, aod=False):
                     outline=(120, 124, 132, 255), width=int(0.8 * K))
         text(d, (wx, wy + 1 * K), str(DAY), 21, (40, 42, 48, 255), FONT_NUM)
         # text field at 9
-        text(d, (C - 112 * K, C - 10 * K), f"VO2 MAX {VO2}", 13.5, ink + (255,), FONT_TXT, spacing=0.9)
-        text(d, (C - 112 * K, C + 12 * K), "1930's minimalist", 13.5, ink + (215,), FONT_TXT, spacing=0.6)
+        text(d, (C - 112 * K, C - 10 * K), "VO2 MAX", 13.5, ink + (255,), FONT_TXT, spacing=1.6)
+        text(d, (C - 112 * K, C + 12 * K), f"{VO2} ml/kg/min", 13.5, ink + (215,), FONT_TXT, spacing=0.6)
         # subdials
         subdial(d, -85, t, [(0, "200"), (90, "50"), (180, ""), (270, "150")], f"♥ {HR}",
                 HR / 200 * 360, t["hand"])
@@ -173,8 +179,8 @@ def face(t, aod=False):
     # main hands
     hc = t["hand"] if not aod else (170, 170, 170)
     edge = (60, 64, 72) if sum(t["base"]) < 450 else (20, 24, 34)
-    hand(d, (HOUR % 12 + MINUTE / 60) * 30, 118, 3.2, 5.0, hc, edge, aod)
-    hand(d, MINUTE * 6, 200, 3.2, 0, hc, edge, aod)
+    hand(d, (HOUR % 12 + MINUTE / 60) * 30, 122, 2.4, 4.6, hc, edge, aod)
+    hand(d, MINUTE * 6, 204, 2.0, 0, hc, edge, aod)
     if not aod:
         d.ellipse([C - 7 * K, C - 7 * K, C + 7 * K, C + 7 * K], fill=hc + (255,), outline=edge + (255,), width=int(0.7 * K))
         d.ellipse([C - 2.5 * K, C - 2.5 * K, C + 2.5 * K, C + 2.5 * K], fill=edge + (255,))
