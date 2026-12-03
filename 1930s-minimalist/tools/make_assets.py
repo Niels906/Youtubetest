@@ -167,8 +167,8 @@ def build(root, sizes=SIZES):
         texture_sand(n).save(os.path.join(ddir, "dial_sand.png"), optimize=True)
         with open(os.path.join(ddir, "drawables.xml"), "w") as f:
             f.write('<drawables>\n'
-                    '    <bitmap id="DialDark" filename="dial_dark.png" />\n'
-                    '    <bitmap id="DialSand" filename="dial_sand.png" />\n'
+                    '    <bitmap id="DialDark" filename="dial_dark.png" automaticPalette="false" dithering="none" />\n'
+                    '    <bitmap id="DialSand" filename="dial_sand.png" automaticPalette="false" dithering="none" />\n'
                     '</drawables>\n')
         s = n / 454
         xml = ["<fonts>"]
