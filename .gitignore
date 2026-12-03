@@ -88,3 +88,11 @@ fastlane/test_output
 # https://github.com/johnno1962/injectionforxcode
 
 iOSInjectionProject/
+
+# Garmin developer signing key - never commit
+developer_key
+developer_key.*
+*.der
+*.pem
+# Connect IQ build output
+bin/
