@@ -103,7 +103,8 @@ class MinimalistView extends WatchUi.WatchFace {
         }
     }
 
-    // centred text with extra letter spacing
+    // Centred text with extra letter spacing. Spacing shrinks (down to 0) for long labels
+    // so the text never runs into numeral 9 or the subdials: max width 118 (454-units).
     private function drawSpaced(dc as Graphics.Dc, cx as Float, cy as Float, font as Graphics.FontType,
                                 text as String, spacing as Float) as Void {
         var chars = text.toCharArray();
@@ -114,7 +115,13 @@ class MinimalistView extends WatchUi.WatchFace {
             widths.add(w);
             total += w;
         }
-        total += spacing * (chars.size() - 1);
+        var gaps = chars.size() - 1;
+        var maxWidth = Geo.k(118);
+        if (gaps > 0 && total + spacing * gaps > maxWidth) {
+            spacing = (maxWidth - total) / gaps;
+            if (spacing < 0.0) { spacing = 0.0; }
+        }
+        total += spacing * gaps;
         var x = cx - total / 2.0;
         for (var j = 0; j < chars.size(); j++) {
             dc.drawText(x, cy, font, chars[j].toString(), Graphics.TEXT_JUSTIFY_LEFT | Graphics.TEXT_JUSTIFY_VCENTER);
