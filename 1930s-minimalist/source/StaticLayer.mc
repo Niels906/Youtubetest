@@ -65,7 +65,7 @@ module StaticLayer {
         if (windowKind != DataSources.W_NONE) {
             var hw = windowHalfWidth(windowKind);
             var wx = r + Geo.k(WIN_X);
-            dc.setColor(t[:sub] as Number, Graphics.COLOR_TRANSPARENT);
+            dc.setColor(t[:frame] as Number, Graphics.COLOR_TRANSPARENT);
             dc.fillRectangle(wx - hw, r - Geo.k(17), hw * 2, Geo.k(34));
             dc.setColor(0xEEEEEC, Graphics.COLOR_TRANSPARENT);
             dc.fillRectangle(wx - hw + Geo.k(2), r - Geo.k(15), hw * 2 - Geo.k(4), Geo.k(30));

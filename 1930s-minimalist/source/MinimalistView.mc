@@ -81,7 +81,7 @@ class MinimalistView extends WatchUi.WatchFace {
 
         // subdial values + hands
         drawGauge(dc, _top, -StaticLayer.SUB_Y, t[:hand] as Number, t, ink);
-        drawGauge(dc, _bottom, StaticLayer.SUB_Y, Theme.GOLD, t, ink);
+        drawGauge(dc, _bottom, StaticLayer.SUB_Y, t[:accent] as Number, t, ink);
 
         // main hands
         Hands.drawMain(dc, clock.hour, clock.min, r, r, t, false);
